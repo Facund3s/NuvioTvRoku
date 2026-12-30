@@ -9,7 +9,7 @@
 
 <h1 align="center">Nuvio TV para ROKU</h1>
 
-**Edição pessoal baseada na Build 164 beta de [barrospxpb/NuvioTV-Roku](https://github.com/barrospxpb/NuvioTV-Roku).**
+** O aplicativo foi melhorado para conter opções personalizáveis assim como as versões Android Tv e Desktop. 
 
 ## Busca e navegação
 
@@ -212,6 +212,10 @@ O app usa a nota IMDb do catálogo como alternativa. A seção duplicada de nota
 
 **Nuvio TV para Roku · v2.1-beta · Build 200**  
 [Repositório do projeto](https://github.com/Facund3s/NuvioTvRoku)
+
+## Créditos
+
+**Edição pessoal baseada na Build 164 beta de [barrospxpb/NuvioTV-Roku](https://github.com/barrospxpb/NuvioTV-Roku).**
 
 ## Origem e licença
 
