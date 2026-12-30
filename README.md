@@ -9,7 +9,7 @@
 
 <h1 align="center">Nuvio TV para ROKU</h1>
 
-** O aplicativo foi melhorado para conter opções personalizáveis assim como as versões Android Tv e Desktop. 
+**O aplicativo foi melhorado para conter opções personalizáveis assim como as versões Android Tv e Desktop.**
 
 ## Busca e navegação
 
