@@ -13,7 +13,7 @@
   
 <h1 align="center">Nuvio TV para ROKU</h1>
 
-**O aplicativo foi melhorado para conter opções personalizáveis assim como as versões Android Tv e Desktop do [Nuvio Oficial](https://github.com/NuvioMedia). **
+**O aplicativo foi melhorado para conter opções personalizáveis assim como as versões Android Tv e Desktop do [Nuvio Oficial](https://github.com/NuvioMedia).**
 
 <p align="center">
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c2b04354-4e31-4917-a861-48bdcebde4a4" />
