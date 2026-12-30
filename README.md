@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/Facund3s/NuvioTvRoku/blob/main/pictures/Nuvio.gif?raw=true" width="280" alt="Nuvio TV">
+</p>
+
 # Nuvio TV para Roku
 
 **Versão 2.0 · Build 169** — Edição pessoal baseada na Build 164 beta de [barrospxpb/NuvioTV-Roku](https://github.com/barrospxpb/NuvioTV-Roku).
