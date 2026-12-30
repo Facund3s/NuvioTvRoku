@@ -7,6 +7,10 @@
   <br />
 </div>
 
+<p align="center">
+  <a href="https://discord.gg/streamvio"><img src="https://img.shields.io/badge/Comunidade_Brasil-Discord-blue?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.com/invite/YvCqRYe9gw"><img src="https://img.shields.io/discord/1539847210143981619?label=Membros&logo=discord&logoColor=white" alt="Discord Online"></a>
+  
 <h1 align="center">Nuvio TV para ROKU</h1>
 
 **O aplicativo foi melhorado para conter opções personalizáveis assim como as versões Android Tv e Desktop.**
