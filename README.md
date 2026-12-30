@@ -15,6 +15,12 @@
 
 **O aplicativo foi melhorado para conter opções personalizáveis assim como as versões Android Tv e Desktop.**
 
+<p align="center">
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c2b04354-4e31-4917-a861-48bdcebde4a4" />
+
+  <br />
+</div>
+
 ## Busca e navegação
 
 - O teclado QWERTY fica na parte inferior da tela, com bloco numérico, espaço e teclas para apagar um caractere ou limpar a pesquisa.
