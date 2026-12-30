@@ -61,7 +61,7 @@ Escolha quantos pôsteres inteiros aparecem em cada carrossel antes da expansão
 </div>
 
 - O pôster em foco se expande e ocupa o espaço de mais uma capa. A grade e os cartões horizontais mantêm as dimensões anteriores.
-- As capas e o seletor passaram a usar o mesmo raio de referência de 22 px. O contorno foi reduzido de 6 para 3 px em Full HD. [Issue #5](https://github.com/Facund3s/NuvioTvRoku/issues/5)
+- As capas e o seletor passaram a usar o mesmo raio de referência de 22 px. O contorno foi reduzido de 6 para 3 px em Full HD.
 - Correção dos cantos escuros, da capa duplicada durante a expansão e do desalinhamento dos degradês em cartões verticais, quadrados, horizontais e expandidos.
 - O app usa recorte nativo nos aparelhos compatíveis e recorte em faixas nos demais.
 
